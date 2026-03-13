@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Ameeraz Beauty Salon – Premium Beauty & Skincare Lahore</title>
+  <!-- SEO Meta -->
+  <meta name="description" content="Ameeraz Beauty Salon – professional hair, bridal makeup & skincare in Gulberg, Lahore. Luxury salon for women & men. Book your appointment today.">
+  <meta name="keywords" content="beauty salon Lahore, bridal makeup Gulberg, facial treatment, hair styling, manicure pedicure, Ameeraz">
+  <meta name="author" content="Ameeraz Beauty Salon">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ameeraz Beauty Salon – Your Beauty, Our Passion">
+  <meta property="og:description" content="Premium beauty services in Lahore: bridal makeup, hair, skincare & more. Visit our Gulberg salon.">
+  <meta property="og:type" content="website">
+  <!-- Tailwind + Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Lightbox CSS (simple) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/css/glightbox.min.css" />
+  <style>
+    * { font-family: 'Montserrat', sans-serif; }
+    h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+    body { background: #fffcf9; } /* soft beige-pink background */
+    .gold-text { color: #b78c5a; }
+    .gold-bg { background-color: #b78c5a; }
+    .gold-border { border-color: #b78c5a; }
+    .soft-pink-bg { background-color: #fde9f0; }
+    .hover-lift { transition: all 0.3s ease; }
+    .hover-lift:hover { transform: translateY(-6px); box-shadow: 0 25px 30px -15px rgba(183, 140, 90, 0.2); }
+    .sticky-nav { backdrop-filter: blur(12px); background-color: rgba(255, 255, 255, 0.85); }
+    .whatsapp-float, .call-float { position: fixed; bottom: 20px; right: 20px; z-index: 50; border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(0,0,0,0.15); transition: 0.2s; }
+    .call-float { right: 100px; background: #b78c5a; color: white; } /* gold call button */
+    .whatsapp-float { background: #25d366; color: white; }
+    .whatsapp-float:hover, .call-float:hover { transform: scale(1.1); }
+    .gallery-image { cursor: pointer; transition: 0.3s; aspect-ratio: 1/1; object-fit: cover; border-radius: 0.75rem; }
+    .gallery-image:hover { opacity: 0.85; box-shadow: 0 20px 30px -8px rgba(0,0,0,0.2); }
+    .testimonial-card { background: white; border-radius: 1.5rem; padding: 1.75rem; box-shadow: 0 6px 18px #f0d9cc; }
+    .service-card { background: white; border-radius: 1.5rem; padding: 1.5rem; box-shadow: 0 8px 20px rgba(183,140,90,0.08); border: 1px solid #ffeae1; }
+    .btn-gold { background: #b78c5a; color: white; border-radius: 2rem; padding: 0.7rem 2rem; font-weight: 500; transition: 0.2s; }
+    .btn-gold:hover { background: #9e6f41; }
+    .btn-outline-gold { border: 1.5px solid #b78c5a; color: #b78c5a; border-radius: 2rem; padding: 0.7rem 2rem; font-weight: 500; transition: 0.2s; }
+    .btn-outline-gold:hover { background: #b78c5a; color: white; }
+    input, select, textarea { border-radius: 1rem !important; border: 1px solid #eed5c4; padding: 0.8rem 1.2rem; width: 100%; background: white; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #b78c5a; outline-offset: 2px; }
+    /* rating stars */
+    .stars i { color: #f8b84a; margin-right: 2px; }
+    /* floating call/whatsapp on mobile */
+    @media (max-width: 640px) { .call-float { right: 90px; } }
+  </style>
+  <!-- Structured data (LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Ameeraz Beauty Salon",
+    "image": "https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "MM Alam Rd, Block C1, Gulberg",
+      "addressLocality": "Lahore",
+      "postalCode": "54000",
+      "addressCountry": "PK"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 31.5204,
+      "longitude": 74.3587
+    },
+    "url": "https://ameerazbeauty.com",
+    "telephone": "+92 322 8484442",
+    "priceRange": "₨₨₨",
+    "openingHours": "Mo-Su 10:00-20:00"
+  }
+  </script>
+</head>
+<body class="antialiased text-gray-800">
+
+<!-- STICKY NAVIGATION -->
+<nav class="sticky top-0 z-40 sticky-nav border-b border-gold/20 py-3 px-4 md:px-8 flex justify-between items-center">
+  <div class="flex items-center gap-1">
+    <i class="fa-solid fa-spa gold-text text-xl"></i>
+    <span class="font-semibold text-lg serif gold-text">Ameeraz</span>
+  </div>
+  <div class="hidden md:flex gap-6 text-sm font-medium">
+    <a href="#home" class="hover:gold-text">Home</a>
+    <a href="#about" class="hover:gold-text">About</a>
+    <a href="#services" class="hover:gold-text">Services</a>
+    <a href="#gallery" class="hover:gold-text">Gallery</a>
+    <a href="#reviews" class="hover:gold-text">Reviews</a>
+    <a href="#contact" class="hover:gold-text">Contact</a>
+  </div>
+  <div class="flex gap-2">
+    <a href="#book" class="btn-gold text-sm py-2 px-4 hidden sm:block">Book now</a>
+    <a href="tel:+923228484442" class="btn-outline-gold text-sm py-2 px-4 hidden sm:block"><i class="fa-solid fa-phone mr-1"></i>Call</a>
+    <i class="fa-solid fa-bars text-2xl gold-text md:hidden"></i> <!-- simplistic -->
+  </div>
+</nav>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/923228484442" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp text-3xl"></i></a>
+<a href="tel:+923228484442" class="call-float"><i class="fa-solid fa-phone text-2xl"></i></a>
+
+<main class="max-w-7xl mx-auto px-4 md:px-6">
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative rounded-3xl overflow-hidden mt-4" style="background-image: url('https://images.pexels.com/photos/5069603/pexels-photo-5069603.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'); background-size: cover; background-position: center 20%;">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/40 via-black/20 to-transparent"></div>
+    <div class="relative z-10 py-20 md:py-32 px-6 md:px-12 text-white">
+      <h1 class="serif text-4xl md:text-6xl font-bold leading-tight">Ameeraz Beauty Salon<br><span class="gold-text">– Your Beauty, Our Passion</span></h1>
+      <p class="text-lg md:text-2xl mt-4 max-w-xl">Professional beauty, skincare, and hair services in Lahore</p>
+      <div class="flex flex-wrap gap-4 mt-8">
+        <a href="#book" class="btn-gold text-base px-8 py-3 shadow-lg">📅 Book Appointment</a>
+        <a href="tel:+923228484442" class="btn-outline-gold text-base px-8 py-3 border-white text-white hover:bg-white hover:text-gray-800"><i class="fa-solid fa-phone mr-2"></i>Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="my-20 scroll-mt-20">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="serif text-4xl gold-text mb-6">About Ameeraz Beauty Salon</h2>
+        <p class="text-gray-700 leading-relaxed">Welcome to <span class="font-semibold">Ameeraz Beauty Salon</span> – the epitome of luxury in the heart of Gulberg, Lahore. We blend international techniques with local expertise to offer flawless bridal makeup, rejuvenating skincare, precision hair styling, and relaxing treatments for both women and men. Our professional staff ensures every visit leaves you feeling pampered and radiant. Customer satisfaction is our signature, and we take pride in using premium products in a serene, elegant environment.</p>
+        <div class="mt-6 flex gap-3 text-gold">
+          <i class="fa-regular fa-gem text-2xl"></i>
+          <i class="fa-regular fa-star text-2xl"></i>
+          <i class="fa-regular fa-snowflake text-2xl"></i>
+        </div>
+      </div>
+      <div class="rounded-3xl overflow-hidden shadow-2xl">
+        <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Salon interior premium" class="w-full h-auto object-cover hover:scale-105 transition duration-700" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION (cards with icons & price placeholder) -->
+  <section id="services" class="my-20 scroll-mt-20">
+    <h2 class="serif text-4xl gold-text text-center mb-4">Our Signature Services</h2>
+    <p class="text-center max-w-xl mx-auto text-gray-600">Luxury treatments tailored for your beauty</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mt-12">
+      <!-- card 1 -->
+      <div class="service-card hover-lift text-center group">
+        <i class="fa-solid fa-scissors gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Hair Styling & Cutting</h3>
+        <p class="text-sm text-gray-500 mt-1">Precision cuts & trends</p>
+        <p class="text-gold font-medium mt-2">PKR 1,500+</p>
+      </div>
+      <!-- card 2 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-solid fa-crown gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Bridal Makeup</h3>
+        <p class="text-sm text-gray-500 mt-1">Flawless, long-lasting</p>
+        <p class="text-gold font-medium mt-2">PKR 8,500+</p>
+      </div>
+      <!-- card 3 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-solid fa-mask gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Party Makeup</h3>
+        <p class="text-sm text-gray-500 mt-1">Glamorous looks</p>
+        <p class="text-gold font-medium mt-2">PKR 4,500+</p>
+      </div>
+      <!-- card 4 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-regular fa-face-smile gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Facial & Skin Care</h3>
+        <p class="text-sm text-gray-500 mt-1">Hydrating & glow</p>
+        <p class="text-gold font-medium mt-2">PKR 3,000+</p>
+      </div>
+      <!-- card 5 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-solid fa-paint-roller gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Hair Coloring</h3>
+        <p class="text-sm text-gray-500 mt-1">Global & highlights</p>
+        <p class="text-gold font-medium mt-2">PKR 4,000+</p>
+      </div>
+      <!-- card 6 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-regular fa-hand gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Manicure & Pedicure</h3>
+        <p class="text-sm text-gray-500 mt-1">Spa for hands & feet</p>
+        <p class="text-gold font-medium mt-2">PKR 2,500+</p>
+      </div>
+      <!-- card 7 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-solid fa-feather gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Waxing</h3>
+        <p class="text-sm text-gray-500 mt-1">Gentle & clean</p>
+        <p class="text-gold font-medium mt-2">PKR 800+</p>
+      </div>
+      <!-- card 8 -->
+      <div class="service-card hover-lift text-center">
+        <i class="fa-solid fa-eye gold-text text-3xl mb-3"></i>
+        <h3 class="font-semibold">Threading</h3>
+        <p class="text-sm text-gray-500 mt-1">Precise shaping</p>
+        <p class="text-gold font-medium mt-2">PKR 300+</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION with lightbox -->
+  <section id="gallery" class="my-20 scroll-mt-20">
+    <h2 class="serif text-4xl gold-text text-center mb-4">Salon Moments</h2>
+    <p class="text-center mb-10">Glimpses of our artistry and interior</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 gallery-grid">
+      <!-- all images from Pexels / Unsplash (free) -->
+      <a href="https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hair styling" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Salon interior" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/5069603/pexels-photo-5069603.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/5069603/pexels-photo-5069603.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bridal makeup" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/6629882/pexels-photo-6629882.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/6629882/pexels-photo-6629882.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Facial treatment" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/3738081/pexels-photo-3738081.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/3738081/pexels-photo-3738081.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Manicure" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/10859318/pexels-photo-10859318.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/10859318/pexels-photo-10859318.jpeg?auto=compress&cs=tinysrgb&w=600" alt="beauty professionals" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/6474511/pexels-photo-6474511.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/6474511/pexels-photo-6474511.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hair coloring" loading="lazy"></a>
+      <a href="https://images.pexels.com/photos/5069604/pexels-photo-5069604.jpeg?auto=compress&cs=tinysrgb&w=600" class="glightbox" data-gallery="salon-gallery"><img class="gallery-image" src="https://images.pexels.com/photos/5069604/pexels-photo-5069604.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Party makeup" loading="lazy"></a>
+    </div>
+  </section>
+
+  <!-- BOOK APPOINTMENT functional form with WA confirmation -->
+  <section id="book" class="my-20 scroll-mt-20 bg-white/60 p-6 md:p-10 rounded-3xl shadow-sm">
+    <h2 class="serif text-4xl gold-text text-center mb-2">Book Your Appointment</h2>
+    <p class="text-center mb-8">We'll confirm via WhatsApp</p>
+    <form id="bookingForm" class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto" onsubmit="sendWhatsApp(event)">
+      <input type="text" placeholder="Your Name *" id="name" required>
+      <input type="tel" placeholder="Phone Number *" id="phone" required>
+      <select id="service" required>
+        <option value="">Select Service</option>
+        <option>Hair Styling & Cutting</option>
+        <option>Bridal Makeup</option>
+        <option>Party Makeup</option>
+        <option>Facial & Skin Care</option>
+        <option>Hair Coloring</option>
+        <option>Manicure & Pedicure</option>
+        <option>Waxing</option>
+        <option>Threading</option>
+      </select>
+      <input type="date" id="date" required>
+      <input type="time" id="time" required>
+      <textarea id="message" placeholder="Special requests..." rows="2"></textarea>
+      <div class="md:col-span-2 flex flex-col sm:flex-row gap-4 items-center justify-between">
+        <button type="submit" class="btn-gold w-full sm:w-auto px-10 py-3 text-lg"><i class="fab fa-whatsapp mr-2"></i>Send via WhatsApp</button>
+        <p class="text-sm text-gray-500" id="formFeedback"></p>
+      </div>
+    </form>
+  </section>
+
+  <!-- CUSTOMER REVIEWS (pakistani names, 5 stars) -->
+  <section id="reviews" class="my-20 scroll-mt-20">
+    <h2 class="serif text-4xl gold-text text-center mb-10">Client Love</h2>
+    <div class="grid md:grid-cols-4 gap-5">
+      <div class="testimonial-card"><div class="stars mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="italic">“Amazing bridal makeup and very professional staff.”</p><p class="font-semibold mt-2">— Ayesha Khan</p></div>
+      <div class="testimonial-card"><div class="stars mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="italic">“Facial treatment was relaxing and results were excellent.”</p><p class="font-semibold mt-2">— Sana Malik</p></div>
+      <div class="testimonial-card"><div class="stars mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="italic">“Highly recommend for hair styling and beauty services.”</p><p class="font-semibold mt-2">— Maria Ahmed</p></div>
+      <div class="testimonial-card"><div class="stars mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="italic">“Best beauty salon experience in Gulberg Lahore.”</p><p class="font-semibold mt-2">— Hina Ali</p></div>
+    </div>
+  </section>
+
+  <!-- GOOGLE MAP LOCATION + CONTACT -->
+  <section id="contact" class="my-20 scroll-mt-20 grid md:grid-cols-2 gap-8 items-start">
+    <div>
+      <h2 class="serif text-4xl gold-text mb-6">Visit us</h2>
+      <!-- map embed from provided link (approx) -->
+      <iframe class="w-full h-72 rounded-3xl shadow-lg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3400.0000000000005!2d74.3587!3d31.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190431e3b00001%3A0x1234abcd!2sMM%20Alam%20Rd%2C%20Gulberg%2C%20Lahore!5e0!3m2!1sen!2s!4v1710000000000" allowfullscreen="" loading="lazy"></iframe>
+      <p class="mt-4 text-gray-700"><i class="fa-solid fa-location-dot gold-text mr-2"></i>MM Alam Rd, Block C1, Gulberg, Lahore 54000</p>
+      <div class="flex gap-4 mt-4 flex-wrap">
+        <a href="tel:+923228484442" class="bg-soft-pink-bg px-5 py-2 rounded-full"><i class="fa-solid fa-phone gold-text"></i> +92 322 8484442</a>
+        <a href="https://wa.me/923228484442" class="bg-soft-pink-bg px-5 py-2 rounded-full"><i class="fab fa-whatsapp gold-text"></i> WhatsApp</a>
+        <a href="https://maps.app.goo.gl/pymTcLGmeaJLXHA89" target="_blank" class="bg-soft-pink-bg px-5 py-2 rounded-full"><i class="fa-regular fa-map gold-text"></i> Directions</a>
+      </div>
+    </div>
+    <!-- quick contact card -->
+    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gold/10">
+      <h3 class="text-2xl serif gold-text mb-4">Opening Hours</h3>
+      <p>Mon - Sun: 10:00 AM – 8:00 PM</p>
+      <hr class="my-4">
+      <h3 class="text-2xl serif gold-text mb-4">Connect</h3>
+      <div class="flex gap-6 text-3xl">
+        <a href="#" class="gold-text hover:text-gray-600"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="gold-text hover:text-gray-600"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="gold-text hover:text-gray-600"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gold/20 py-10 mt-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-sm">
+    <div>
+      <h4 class="font-bold serif gold-text">Ameeraz Beauty</h4>
+      <p class="mt-2 text-gray-500">Your beauty, our passion.</p>
+    </div>
+    <div>
+      <h5 class="font-semibold">Quick Links</h5>
+      <ul class="mt-2 space-y-1 text-gray-500"><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li></ul>
+    </div>
+    <div>
+      <h5 class="font-semibold">Services</h5>
+      <ul class="mt-2 space-y-1 text-gray-500"><li>Bridal</li><li>Hair</li><li>Skincare</li></ul>
+    </div>
+    <div>
+      <h5 class="font-semibold">Contact</h5>
+      <p class="mt-2 text-gray-500">+92 322 8484442<br>Gulberg, Lahore</p>
+      <div class="flex gap-3 mt-3 text-gold"><i class="fab fa-facebook"></i><i class="fab fa-instagram"></i><i class="fab fa-tiktok"></i></div>
+    </div>
+  </footer>
+</main>
+
+<!-- Lightbox JS + simple form WA -->
+<script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+  // lightbox
+  const lightbox = GLightbox({ selector: '.glightbox' });
+
+  // booking form – send via WhatsApp
+  window.sendWhatsApp = function(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const date = document.getElementById('date').value;
+    const time = document.getElementById('time').value;
+    const message = document.getElementById('message').value.trim();
+
+    if(!name || !phone || !service || !date || !time) {
+      document.getElementById('formFeedback').innerText = 'Please fill all required fields.';
+      return false;
+    }
+
+    const text = `New Appointment%0A%0AName: ${name}%0APhone: ${phone}%0AService: ${service}%0ADate: ${date}%0ATime: ${time}%0AMessage: ${message || '—'}`;
+    const waUrl = `https://wa.me/923228484442?text=${text}`;
+    window.open(waUrl, '_blank');
+    document.getElementById('formFeedback').innerHTML = '✅ Redirecting to WhatsApp...';
+    return false;
+  };
+
+  // smooth scrolling (simple)
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const href = this.getAttribute('href');
+      if(href === "#" || href === "") return;
+      const target = document.querySelector(href);
+      if(target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+<!-- extra dummy meta -->
+<meta name="geo.region" content="PK-PB">
+<meta name="geo.placename" content="Lahore">
+</body>
+</html>
